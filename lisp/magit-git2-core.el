@@ -56,7 +56,8 @@ A list of strings, each a curl command line argument, such as
 \(\"--proxy\" \"http://proxy:3128\") or (\"--cacert\" \"/etc/my-ca.pem\").
 They follow the options this package passes, so where curl takes the
 last of an option, as with \"--max-time\", they override it.  They
-must not write the download elsewhere or make curl print to stdout."
+must not write the download elsewhere.  Whatever curl prints becomes
+the message of a failed download."
   :type '(repeat string))
 
 (defvar magit-git2-core-loaded-hook nil
